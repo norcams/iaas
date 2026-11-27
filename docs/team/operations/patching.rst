@@ -2,10 +2,44 @@
 Patching
 ========
 
-Last changed: 2023-08-13
+Last changed: 2026-11-27
 
 .. contents:: Table of Contents
     :depth: 2
+
+Notify NREC customers
+=====================
+
+Before patching starts, notify NREC customers about the maintenance
+window. Publish the notice to Slack and to status.nrec.no with
+``publish_status.py`` from :file:`$himlarcli`.
+
+Slack status::
+
+  ./publish_status.py slack -t notify/slack/maintenance.txt
+  Fill in template variables (press Enter to leave blank):
+    affected_services:
+    duration: 4 h
+    start_time: 2026-12-02 10.00 UTC+1
+  ┌───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┐
+  │ :warning: *Scheduled maintenance - 2026-12-02 10.00 UTC+1* :warning:                                                              │
+  │                                                                                                                                   │
+  │ There will be an outage starting at 2026-12-02 10.00 UTC+1, which will last approximately 4 h.                                    │
+  │                                                                                                                                   │
+  │ *Reason for outage:*                                                                                                              │
+  │                                                                                                                                   │
+  │ We will be applying updates to servers and rebooting them                                                                         │
+  │                                                                                                                                   │
+  │ *Affected Services:*                                                                                                              │
+  │                                                                                                                                   │
+  │                                                                                                                                   │
+  │ All API services and the dashboard will be unavailable in BGO and OSL due to maintenance. Running instances will not be affected. │
+  └───────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────────┘
+  Are you sure you want to publish? (yes|no)? yes
+
+status.nrec.no::
+
+  ./publish_status.py status --debug -t notify/slack/maintenance.txt -m 'Services will be unavailable on Wednesday, December 2 between 10:00 and 14:00 in BGO and OSL due to maintenance. Running instances will not be affected.'
 
 Update repo
 ============
