@@ -2,7 +2,7 @@
 Vakt
 ====
 
-Sist endret: 2026-07-02
+Sist endret: 2026-12-14
 
 Mange i NREC deltar i en vaktordning i arbeidstiden. Vakten går over en hel
 uke.
@@ -13,12 +13,13 @@ Rotasjon
 =========== === === ===
 Deltaker    Uke Uke Uke
 =========== === === ===
-Mikael       32  38  44
-Erik         33  39  45
-Ivar         34  40  46
-Trond        35  41  47
-Terje        36  42  48
-Lennart      37  43  49
+Mikael       50   3  10
+Erik         51   4  11
+Ivar         52   5  12
+Ahmed        --   6  13
+Trond        53   7  14
+Terje         1   8  15
+Lennart       2   9  16
 =========== === === ===
 
 Instruks
