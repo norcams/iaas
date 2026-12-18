@@ -22,3 +22,4 @@ project.
     start-swicth-install.rst
     dashboard-themes
     dangling-volume-attachment-remedy
+    vgpu-mdev-crossover
